@@ -80,8 +80,11 @@ Dr. Liu is a Member of IEEE. His primary research areas include **resilient opti
 - Photonic Network Communications
 
 ### Conference 
-- **TPC Member**: 2026 Globecom, 2025/2026 IEEE ISCC, 2026 ICT
+- **TPC Member**: 2026 GLOBECOM, 2025/2026 IEEE ISCC, 2026 ICT
 - **Reviewer**: 2023 IWCMC, 2022 18th WiMob, 2022 IEEE ISCC, 2020 IEEE GLOBECOM, 2019 6-th ICT-DM 2019
+
+## News
+- \[Aug. 2026\] Our paper "On p-Cycle-based Disaster Protection for Optical Network Provisioning" has been accepted by 2026 GLOBECOM!
 
 ## Contact
 - **Email**: yhliu **AT**{gbu.edu}.cn
