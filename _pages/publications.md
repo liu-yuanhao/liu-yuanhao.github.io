@@ -28,7 +28,7 @@ author_profile: true
 
 - **Yuanhao Liu**, Yuxuan He, Yongjun Li, Zhiqiang Ma, Xiang Wang, Min Ju, Xuan Li, and Xin Li “Cost-Oriented and Delay-Constrained Anycasting for Service Function Chain Provisioning Leveraging Cloud-Edge Collaboration in Space-Air-Ground Integrated Networks,” *IEEE Internet of Things Journal*, vol. 12, no. 4, pp. 4475-4487, Feb. 2025.
 
-- Minwei Fan, **Yuanhao Liu\* (corresponding author)**, and Ning Deng\*, "Disaster-Resilient Provisioning in C+L Multi-Band Optical Networks," *2025 Asia Communications and Photonics Conference (ACP)*, Jiangsu, China, 2025, pp. 1-5.
+- Minwei Fan, **Yuanhao Liu\***, and Ning Deng\*, "Disaster-Resilient Provisioning in C+L Multi-Band Optical Networks," *2025 Asia Communications and Photonics Conference (ACP)*, Jiangsu, China, 2025, pp. 1-5.
 
 - **Yuanhao Liu**, Fen Zhou, Tao Shang, and Juan-Manuel Torres-Moreno, “Disaster Protection for Service Function Chain Provisioning in EO-DCNs,” *IEEE Transactions on Network and Service Management*, vol. 20, no. 3, pp. 2356-2369, Sept. 2023.
 
