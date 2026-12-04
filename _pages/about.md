@@ -47,8 +47,9 @@ Dr. Liu is a Member of IEEE. His primary research areas include **resilient opti
 
 ### Journals
 
-- **Yuanhao Liu**, and Ning Deng, “Shared and Adaptive Unequal Multi-Path Protection in Inter-Datacenter Optical Networks,” *Journal of Lightwave Technology*, Early Access Article, May 2026.
-- **Yuanhao Liu**, Fen Zhou, Michał Pióro, Tao Shang, and Juan-Manuel Torres-Moreno, “Power-Efficient Directed p-Cycle Design Leveraging Loop-Eliminating Flow and Column Generation,” *IEEE Transactions on Network and Service Management*, Early Access Article, Jun. 2026.
+- **Yuanhao Liu**, Ning Deng, Cao Chen, et al, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” *Journal of Optical Communications and Networking*, Accepted.
+- **Yuanhao Liu**, and Ning Deng, “Shared and Adaptive Unequal Multi-Path Protection in Inter-Datacenter Optical Networks,” *Journal of Lightwave Technology*, vol. 44, no. 14, pp. 5889-5902, 15 July15, 2026.
+- **Yuanhao Liu**, Fen Zhou, Michał Pióro, Tao Shang, and Juan-Manuel Torres-Moreno, “Power-Efficient Directed p-Cycle Design Leveraging Loop-Eliminating Flow and Column Generation,” *IEEE Transactions on Network and Service Management*, vol. 23, pp. 5411-5424, Jun. 2026.
 - **Yuanhao Liu**, Fen Zhou, and Tao Shang. “A Novel Initialization Method for Hybrid Underwater Optical Acoustic Networks,” *IEEE Network*, vol. 39, no. 3, pp. 277-284, May 2025.
 - **Yuanhao Liu**, Yuxuan He, Yongjun Li, et al “Cost-Oriented and Delay-Constrained Anycasting for Service Function Chain Provisioning Leveraging Cloud-Edge Collaboration in Space-Air-Ground Integrated Networks,” *IEEE Internet of Things Journal*, vol. 12, no. 4, pp. 4475-4487, Feb. 2025.
 - **Yuanhao Liu**, Fen Zhou, Tao Shang, and Juan-Manuel Torres-Moreno, “Disaster Protection for Service Function Chain Provisioning in EO-DCNs,” *IEEE Transactions on Network and Service Management*, vol. 20, no. 3, pp. 2356-2369, Sept. 2023.
@@ -56,10 +57,11 @@ Dr. Liu is a Member of IEEE. His primary research areas include **resilient opti
     
 ### Conferences
 
+- **Yuanhao Liu**, Ning Deng, and Minwei Fan, “On p-Cycle-based Disaster Protection for Optical Network Provisioning,” *2026 IEEE Global Communications Conference (GLOBECOM)*, Macau, Dec, 2026, Accepted.
 - **Yuanhao Liu**, Ning Deng, Cao Chen, and Jianfei He, “On Resilient OCS-based Data Center Networks,” *2026 IEEE International Conference on Communications (ICC)*, Glasgow, May 2026, pp. 1-6.
-- **Yuanhao Liu**, and Ning Deng, “Disaster-Resilient Provisioning Leveraging Shared Adaptive Unequal Multi-Path Protection in DCONs,” *2025 IEEE Global Communications Conference (GLOBECOM)*, Taipei, Dec.2025, pp. 4077-4082.
-- **Yuanhao Liu**, Fen Zhou, Tao Shang, and Juan-Manuel Torres-Moreno, “Power-efficient and Distance-adaptive Disaster Protection for Service Function Chain Provisioning,” *2022 IEEE Global Communications Conference (GLOBECOM)*, Rio de Janeiro, Brazil, 2022, pp. 4407-4412.
-- **Yuanhao Liu**, Fen Zhou, Cao Chen, Zuqing Zhu, Tao Shang, and Juan-Manuel Torres-Moreno, “Disaster Protection in Inter-DataCenter Networks leveraging Cooperative Storage,” *2020 IEEE Global Communications Conference (GLOBECOM)*, Taipei, 2020, pp. 1-6.
+- **Yuanhao Liu**, and Ning Deng, “Disaster-Resilient Provisioning Leveraging Shared Adaptive Unequal Multi-Path Protection in DCONs,” *2025 IEEE GLOBECOM*, Taipei, Dec.2025, pp. 4077-4082.
+- **Yuanhao Liu**, Fen Zhou, Tao Shang, and Juan-Manuel Torres-Moreno, “Power-efficient and Distance-adaptive Disaster Protection for Service Function Chain Provisioning,” *2022 IEEE GLOBECOM*, Rio de Janeiro, Brazil, 2022, pp. 4407-4412.
+- **Yuanhao Liu**, Fen Zhou, Cao Chen, Zuqing Zhu, Tao Shang, and Juan-Manuel Torres-Moreno, “Disaster Protection in Inter-DataCenter Networks leveraging Cooperative Storage,” *2020 IEEE GLOBECOM*, Taipei, 2020, pp. 1-6.
 - **Yuanhao Liu**, Fen Zhou, Michał Pióro, Tao Shang, Juan-Manuel Torres-Moreno, and Abderrahim Benslimane, “On Flow-based Directed p-cycles in Elastic Optical Networks,” *2022 27th IEEE Symposium on Computers and Communications (ISCC)*, Rhodes Island, Jul. 2022, pp. 1-6.
 
 ## Scholarship
@@ -72,19 +74,24 @@ Dr. Liu is a Member of IEEE. His primary research areas include **resilient opti
 
 ## Academic Services
 ### Journal Reviewer
-- IEEE Communications Magazine
 - IEEE Transactions on Network and Service Management
 - Journal of Optical Communications and Networking
 - IEEE Open Journal of the Communications Society
 - IEEE Networking Letters
+- IEEE Communications Magazine
 - Photonic Network Communications
+- Optical Switching and Networking
+- Annals of Telecommunications
 
 ### Conference 
-- **TPC Member**: 2026 GLOBECOM, 2025/2026 IEEE ISCC, 2026 ICT
-- **Reviewer**: 2023 IWCMC, 2022 18th WiMob, 2022 IEEE ISCC, 2020 IEEE GLOBECOM, 2019 6-th ICT-DM 2019
+- **Session Chair**: 2026 IEEE GLOBECOM, ONS-2.
+- **TPC Member**: 2026 IEEE GLOBECOM, 2025/2026 IEEE ISCC, 2026 ICT.
+- **Reviewer**: 2023 IWCMC, 2022 18th WiMob, 2022 IEEE ISCC, 2020 IEEE GLOBECOM, 2019 6-th ICT-DM 2019.
 
 ## News
-- \[Aug. 2026\] Our paper "On p-Cycle-based Disaster Protection for Optical Network Provisioning" has been accepted by 2026 GLOBECOM!
+- \[Dec. 2026\] Our paper "On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure" has been accepted by JOCN!
+- \[Nov. 2026\] Our paper "Survivable Provisioning in C+L-Band Optical Networks with Single-Band and Full-Band Tunable Transceivers under Link, Node, and Regional Failures" has been accepted by JOCN!
+- \[Aug. 2026\] Our paper "On p-Cycle-based Disaster Protection for Optical Network Provisioning" has been accepted by 2026 IEEE GLOBECOM!
 
 ## Contact
 - **Email**: yhliu **AT**{gbu.edu}.cn
