@@ -1,9 +1,10 @@
 ---
 layout: single
-title: Publications (* corresponding author)
+title: Publications
 permalink: /publications/
 author_profile: true
 ---
+(* corresponding author)
 
 - **Yuanhao Liu**, Ning Deng, Cao Chen, Jifei He, and Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” Journal of Optical Communications and Networking, Accepted.
 
