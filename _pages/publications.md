@@ -6,9 +6,9 @@ author_profile: true
 ---
 (* corresponding author)
 
-- **Yuanhao Liu**, Ning Deng, Cao Chen, Jifei He, and Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” Journal of Optical Communications and Networking, Accepted.
+- **Yuanhao Liu**, Ning Deng, Cao Chen, Jifei He, and Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” *Journal of Optical Communications and Networking*, Accepted.
 
-- Minwei Fan, **Yuanhao Liu\***, Cao Chen\*, Ning Deng\*, and Gangxiang Shen, “Survivable Provisioning in C+L-Band Optical Networks with Single-Band and Full-Band Tunable Transceivers under Link, Node, and Regional Failures,” Journal of Optical Communications and Networking, Accepted
+- Minwei Fan, **Yuanhao Liu\***, Cao Chen\*, Ning Deng\*, and Gangxiang Shen, “Survivable Provisioning in C+L-Band Optical Networks with Single-Band and Full-Band Tunable Transceivers under Link, Node, and Regional Failures,” *Journal of Optical Communications and Networking*, Accepted
   
 - **Yuanhao Liu**, Ning Deng, and Minwei Fan, “On p-Cycle-based Disaster Protection for Optical Network Provisioning,” *2026 IEEE Global Communications Conference (GLOBECOM)*, Accepted.
 
