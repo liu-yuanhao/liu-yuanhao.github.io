@@ -5,17 +5,21 @@ permalink: /publications/
 author_profile: true
 ---
 
+- **Yuanhao Liu**, Ning Deng, Cao Chen, Jifei He, and Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” Journal of Optical Communications and Networking, Accepted.
+
+- Minwei Fan, **Yuanhao Liu\* **, Cao Chen\*, Ning Deng\*, and Gangxiang Shen, “Survivable Provisioning in C+L-Band Optical Networks with Single-Band and Full-Band Tunable Transceivers under Link, Node, and Regional Failures,” Journal of Optical Communications and Networking, Accepted
+  
 - **Yuanhao Liu**, Ning Deng, and Minwei Fan, “On p-Cycle-based Disaster Protection for Optical Network Provisioning,” *2026 IEEE Global Communications Conference (GLOBECOM)*, Accepted.
 
 - **Yuanhao Liu**, Fen Zhou, Michał Pióro, Tao Shang, and Juan-Manuel Torres-Moreno, “Power-Efficient Directed p-Cycle Design Leveraging Loop-Eliminating Flow and Column Generation,” *IEEE Transactions on Network and Service Management*, vol. 23, pp. 5411-5424, 2026.
 
-- Yuxuan He, Yiru Zhang, **Yuanhao Liu\* (corresponding author)**, Li Zhen\*, Xiaodai Dong, Keping Yu, and Derrick Wing Kwan Ng, “Fairness Enhancement in Grant-Free Random Access With Power Control for Cell-Free Massive MIMO,” *IEEE Transactions on Vehicular Technology*, Early Access Article, Jun. 2026.
+- Yuxuan He, Yiru Zhang, **Yuanhao Liu\* **, Li Zhen\*, Xiaodai Dong, Keping Yu, and Derrick Wing Kwan Ng, “Fairness Enhancement in Grant-Free Random Access With Power Control for Cell-Free Massive MIMO,” *IEEE Transactions on Vehicular Technology*, vol. 75, no. 10, pp. 25437-25442, Oct. 2026.
 
 - **Yuanhao Liu**, and Ning Deng, “Shared and Adaptive Unequal Multi-Path Protection in Inter-Datacenter Optical Networks,” *Journal of Lightwave Technology*, vol. 44, no. 14, pp. 5889-5902, 15 July15, 2026.
 
 - **Yuanhao Liu**, Ning Deng, Cao Chen, and Jianfei He, “On Resilient OCS-based Data Center Networks,” *2026 IEEE International Conference on Communications (ICC)*, Glasgow, May 2026, pp. 1-6.
 
-- **Yuanhao Liu**, Xiaolan Xie, Ning Deng, Minwei Fan, and Cao Chen, “High-Resilience Optical Network for Artificial Intelligence Data Centers (Invited),” *Study on Optical Communications*, 2026(4): xx-xx. **(Cover Paper)**
+- **Yuanhao Liu**, Xiaolan Xie, Ning Deng, Minwei Fan, and Cao Chen, “High-Resilience Optical Network for Artificial Intelligence Data Centers (Invited),” *Study on Optical Communications*, 2026, vol. 4, pp.1-9. **(Cover Paper)**
 
 - **Yuanhao Liu**, and Ning Deng, “Disaster-Resilient Provisioning Leveraging Shared Adaptive Unequal Multi-Path Protection in DCONs,” *2025 IEEE Global Communications Conference (GLOBECOM)*, Taipei, Dec.2025, pp. 4077-4082.
 
@@ -47,12 +51,8 @@ author_profile: true
 
 - Tao Shang, Renjie Chen, **Yuanhao Liu**, and Yan Gao, “Performance Analysis of IMC in FSO Systems Over Gamma-Gamma Channel,” *IEEE Photonics Journal*, vol. 10, no. 3, pp. 1-13, Jun. 2018.
 
+<!--
 ### Under Review
 
-- **Yuanhao Liu**, Ning Deng, Cao Chen, Jianfei He, Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” Submitted to *Journal of Optical Communications and Networking* in Aug. 2026.
-
-<!--
 - Xiaolan Xie, **Yuanhao Liu\* (corresponding author)**, Cao Chen, Minwei Fan, Ning Deng\*, and Kezhong Lu, “Disaster Protection in SDM Elastic Optical Network with and without Inter-Core Switching,” Submitted to *2025 IEEE Global Communications Conference (GLOBECOM)* in May 2026.
 -->
-
-- Minwei Fan, **Yuanhao Liu\* (corresponding author)**, Cao Chen\*, Ning Deng\*, Gangxiang Shen, “Survivable C+L Optical Network Provisioning in Different Failure Scenarios,” Submitted to *Journal of Optical Communications and Networking* in Jun. 2026.
