@@ -1,19 +1,19 @@
 ---
 layout: single
-title: Publications
+title: Publications (* corresponding author)
 permalink: /publications/
 author_profile: true
 ---
 
 - **Yuanhao Liu**, Ning Deng, Cao Chen, Jifei He, and Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” Journal of Optical Communications and Networking, Accepted.
 
-- Minwei Fan, **Yuanhao Liu\* **, Cao Chen\*, Ning Deng\*, and Gangxiang Shen, “Survivable Provisioning in C+L-Band Optical Networks with Single-Band and Full-Band Tunable Transceivers under Link, Node, and Regional Failures,” Journal of Optical Communications and Networking, Accepted
+- Minwei Fan, **Yuanhao Liu\***, Cao Chen\*, Ning Deng\*, and Gangxiang Shen, “Survivable Provisioning in C+L-Band Optical Networks with Single-Band and Full-Band Tunable Transceivers under Link, Node, and Regional Failures,” Journal of Optical Communications and Networking, Accepted
   
 - **Yuanhao Liu**, Ning Deng, and Minwei Fan, “On p-Cycle-based Disaster Protection for Optical Network Provisioning,” *2026 IEEE Global Communications Conference (GLOBECOM)*, Accepted.
 
 - **Yuanhao Liu**, Fen Zhou, Michał Pióro, Tao Shang, and Juan-Manuel Torres-Moreno, “Power-Efficient Directed p-Cycle Design Leveraging Loop-Eliminating Flow and Column Generation,” *IEEE Transactions on Network and Service Management*, vol. 23, pp. 5411-5424, 2026.
 
-- Yuxuan He, Yiru Zhang, **Yuanhao Liu\* **, Li Zhen\*, Xiaodai Dong, Keping Yu, and Derrick Wing Kwan Ng, “Fairness Enhancement in Grant-Free Random Access With Power Control for Cell-Free Massive MIMO,” *IEEE Transactions on Vehicular Technology*, vol. 75, no. 10, pp. 25437-25442, Oct. 2026.
+- Yuxuan He, Yiru Zhang, **Yuanhao Liu\***, Li Zhen\*, Xiaodai Dong, Keping Yu, and Derrick Wing Kwan Ng, “Fairness Enhancement in Grant-Free Random Access With Power Control for Cell-Free Massive MIMO,” *IEEE Transactions on Vehicular Technology*, vol. 75, no. 10, pp. 25437-25442, Oct. 2026.
 
 - **Yuanhao Liu**, and Ning Deng, “Shared and Adaptive Unequal Multi-Path Protection in Inter-Datacenter Optical Networks,” *Journal of Lightwave Technology*, vol. 44, no. 14, pp. 5889-5902, 15 July15, 2026.
 
