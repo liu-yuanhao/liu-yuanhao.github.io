@@ -6,7 +6,7 @@ author_profile: true
 ---
 (* corresponding author)
 
-- **Yuanhao Liu**, Ning Deng, Cao Chen, Jifei He, and Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” *Journal of Optical Communications and Networking*, Accepted.
+- **Yuanhao Liu**, Ning Deng, Cao Chen, Jianfei He, and Hua Zhang, “On Proactive Resilience in OCS-enabled Data Center Networks against Link and Switch Failure,” *Journal of Optical Communications and Networking*, Accepted.
 
 - Minwei Fan, **Yuanhao Liu\***, Cao Chen\*, Ning Deng\*, and Gangxiang Shen, “Survivable Provisioning in C+L-Band Optical Networks with Single-Band and Full-Band Tunable Transceivers under Link, Node, and Regional Failures,” *Journal of Optical Communications and Networking*, Accepted
   
@@ -36,7 +36,7 @@ author_profile: true
 
 - Cao Chen, Fen Zhou, **Yuanhao Liu**, and Shilin Xiao, “Throughput Maximization leveraging Just-Enough SNR Margin and Channel Spacing Optimization”, *Journal of Lightwave Technology*, vol. 40, no. 13, pp. 4078-4093, 1 July1, 2022.
 
-- **Yuanhao Liu**, Fen Zhou, Michał Pióro, Tao Shang, Juan-Manuel Torres-Moreno, and Abderrahim Benslimane, “On Flow-based Directed p-cycles in Elastic Optical Networks,” *2022 27th IEEE Symposium on Computers and Communications (ISCC)*, Rhodes Island, Jul. 2022, pp. 1-6.
+- **Yuanhao Liu**, Fen Zhou, Michał Pióro, Tao Shang, Juan-Manuel Torres-Moreno, and Abderrahim Benslimane, “On Flow-based Directed p-Cycles in Elastic Optical Networks,” *2022 27th IEEE Symposium on Computers and Communications (ISCC)*, Rhodes Island, Jul. 2022, pp. 1-6.
 
 - **Yuanhao Liu**, Fen Zhou, Tao Shang, and Juan-Manuel Torres-Moreno, “Power-efficient and Distance-adaptive Disaster Protection for Service Function Chain Provisioning,” *2022 IEEE Global Communications Conference (GLOBECOM)*, Rio de Janeiro, Brazil, 2022, pp. 4407-4412.
 
